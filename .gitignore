@@ -1,0 +1,54 @@
+# Segreti e credenziali: MAI nel repo
+.env
+.env.*
+!.env.example
+.sip_pass
+.cf_account_id
+*.pem
+*.key
+*secret*
+*token*
+credentials*.json
+
+# Configurazione locale (copia personalizzata di config.example.py)
+call_config.py
+
+# Stato runtime, budget, code, approvazioni
+*-usage.json
+*-cooldown.json
+cf-budget.json
+azure-usage.json
+pending-approvals.json
+richieste-chiamata.jsonl
+chiamate-sospese.json
+*.lock
+
+# Audio e registrazioni
+*.wav
+*.mp3
+*.ogg
+*.opus
+*.m4a
+prova.wav
+
+# Log e trascrizioni
+*.log
+*.jsonl
+transcripts/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Backup e vendor locali
+backup-*/
+vendor/
+stt-bench/
+models/
+
+# Sistema/editor
+.DS_Store
+.idea/
+.vscode/

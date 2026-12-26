@@ -1,0 +1,11 @@
+# Dipendenze reali, versioni fissate (verificate 26/12/2026).
+# Licenze: aioice BSD-3, dnspython ISC, ifaddr MIT, cryptography
+# Apache-2.0/BSD-3. Vedi README per le dipendenze opzionali.
+aioice==0.15.1
+dnspython==2.9.2
+ifaddr==0.2.0
+cryptography==51.0.1
+# Opzionali (trascrizione locale / supporto numerico), licenze:
+# vosk Apache-2.0, numpy BSD-3. Decommentare solo se servono.
+# vosk==0.3.45
+# numpy==2.5.5
